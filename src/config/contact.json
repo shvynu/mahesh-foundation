@@ -1,0 +1,19 @@
+{
+  "_note": "Leave a value empty ('') to hide it on the website. Add real details when available.",
+  "address": "Dhamtari, Raipur, Chhattisgarh, India",
+  "phones": ["+91 76102 99999", "+91 70894 09999"],
+  "whatsapp": "",
+  "email": "",
+  "mapQuery": "Dhamtari, Raipur, Chhattisgarh, India",
+  "hours": [
+    { "days": "Monday - Saturday", "time": "10:00 AM - 6:00 PM" },
+    { "days": "Sunday", "time": "By appointment" }
+  ],
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "youtube": "",
+    "x": "",
+    "whatsappChannel": ""
+  }
+}

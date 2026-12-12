@@ -1,0 +1,23 @@
+{
+  "name": "Mahesh Foundation Chhattisgarh",
+  "shortName": "Mahesh Foundation",
+  "tagline": "Serving Humanity with Compassion",
+  "taglineHi": "सेवा ही हमारा संकल्प",
+  "description": "Mahesh Foundation Chhattisgarh, founded by Mr. Hitesh Sinha in memory of Late Shri Mahesh Sinha, is dedicated to serving humanity through compassion, dignity and sustainable social impact.",
+  "heroSubheadline": "Dedicated to serving humanity through compassion, dignity, and sustainable social impact.",
+  "locale": "en_IN",
+  "themeColor": "#0B1F4B",
+  "keywords": ["Mahesh Foundation", "Chhattisgarh NGO", "Dhamtari", "Hitesh Sinha", "mass marriage", "social service", "blanket distribution", "Sondur"],
+  "hero": {
+    "_note": "type: 'image' or 'video'. Put the file in /public/images or /public/videos and change src. 'poster' is used for videos.",
+    "type": "image",
+    "src": "/images/gallery/mass-marriage/gathering-crowd.jpg",
+    "poster": "/images/gallery/mass-marriage/gathering-crowd.jpg"
+  },
+  "donation": {
+    "_note": "Placeholder only. Set 'url' to a payment page when ready; the Donate button then links there.",
+    "enabled": false,
+    "url": ""
+  },
+  "volunteerInterests": ["Mass marriage programmes", "Blanket & relief drives", "Education support", "Medical camps", "Event logistics", "Photography & media"]
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "community-welfare",
+  "order": 6,
+  "title": "Community Welfare",
+  "status": "Ongoing",
+  "icon": "users",
+  "tagline": "Strengthening villages from within.",
+  "summary": "Working alongside gram panchayats, priests and volunteers to bring people together around shared needs and shared faith.",
+  "cover": "/images/gallery/mass-marriage/vedic-rituals.jpg",
+  "story": [
+    "The Sondur programme showed the power of community: villagers from nearby areas came, volunteered, and welcomed the new couples. The Sarpanch of Mechka praised the event as a matter of pride for the entire region.",
+    "Community welfare is the thread that ties the Foundation's work together - every initiative is built with, not just for, the community."
+  ],
+  "impact": [{ "label": "Approach", "value": "Community-led" }],
+  "gallery": "sondur",
+  "video": null,
+  "campaign": null
+}

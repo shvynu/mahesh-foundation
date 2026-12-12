@@ -1,0 +1,73 @@
+{
+  "name": "Mr. Hitesh Sinha",
+  "role": "Founder, Mahesh Foundation Chhattisgarh · State President (Chhattisgarh), Atal Bhartiya Hindu Foundation",
+  "portrait": "/images/founder/portrait.jpg",
+  "summary": "Founder of Mahesh Foundation Chhattisgarh, Mr. Hitesh Sinha leads the Foundation's work in service of poor families - from mass marriages and relief drives to the construction of temples - guided by his late father's values. He also serves in public life as State President (Chhattisgarh) of the Atal Bhartiya Hindu Foundation.",
+  "biography": [
+    "Mr. Hitesh Sinha is the founder of Mahesh Foundation Chhattisgarh, based in Dhamtari. He established the Foundation in memory of his father, Late Shri Mahesh Sinha, and as a way to turn his father's dreams into visible, lasting service for the people of the region.",
+    "Rather than directing from a distance, he is present at his programmes - placing blessings on newly-married couples, handing blankets to families in the cold.",
+    "His approach is straightforward: help should be dignified, public, and practical. Brides leave with the household essentials they need to begin their new lives, and the whole community celebrates alongside them."
+  ],
+  "journey": [
+    { "year": "Roots", "title": "A family of values", "text": "Inspired by the values and dreams of Late Shri Mahesh Sinha." },
+    { "year": "Calling", "title": "From inspiration to institution", "text": "Chooses to formalise that inspiration as Mahesh Foundation Chhattisgarh." },
+    { "year": "On the ground", "title": "Relief in person", "text": "Distributes blankets directly to rural families during the winter." },
+    { "year": "Feb 2026", "title": "A landmark event", "text": "Leads the five-day Sondur observance, the installation of the 40-ft Bholenath statue and the marriage of 11 couples." }
+  ],
+  "publicService": [
+    "Organised a community mass marriage for 11 daughters of poor families, with household gifts for every couple.",
+    "Installed a 40-ft statue of Lord Bholenath near Sondur Dam, creating a new centre of faith for the region.",
+    "Personally leads blanket distribution to families in need.",
+    "Built and installed the 40-ft Muchkundeshwar Mahadev statue; pran pratishtha was performed on 1 March 2026 by Swami Shri Indubhavanand Tirth Maharaj.",
+    "Announced a yearly Mahashivratri mass marriage programme."
+  ],
+  "vision": [
+    { "title": "Dignity in every celebration", "text": "No family should feel lacking at the time of their daughter's wedding." },
+    { "title": "Care for the vulnerable", "text": "A home for orphaned children and an elder care home, each with 100 beds." },
+    { "title": "Faith that unites", "text": "Sacred places that bring communities together in harmony." }
+  ],
+  "speech": {
+    "title": "In his words",
+    "source": "Press coverage, Dainik Bhaskar, Dhamtari - 3 March 2026 (translated from Hindi)",
+    "paragraphs": [
+      "This programme is an effort to fulfil my late father's dream - the installation of Lord Bholenath's statue in the region and the support of poor families.",
+      "Performing the marriage of the daughters of 11 poor families with social dignity was our first priority."
+    ]
+  },
+  "quotes": [
+    { "text": "It is an effort to realise my late father's dream.", "source": "Dainik Bhaskar, 3 Mar 2026" },
+    { "text": "Giving the daughters of poor families a respectful marriage is our priority.", "source": "Dainik Bhaskar, 3 Mar 2026" },
+    { "text": "Such programmes will continue for the support of poor families.", "source": "Haribhoomi, 1 Mar 2026" }
+  ],
+  "achievements": [
+    { "title": "11 couples wed", "text": "Community marriage conducted on 28 February 2026 at Mechka, Sondur." },
+    { "title": "40-ft statue installed", "text": "Muchkundeshwar Mahadev statue at the Muchkund Rishi sthal near Sondur Dam." },
+    { "title": "5-day observance", "text": "Puja, havan, bhajan-kirtan, Rudrabhishek, Chandi yagya and bhandara for thousands of devotees." },
+    { "title": "Temple builder", "text": "Credited on the consecration plaque as the builder of the Muchkundeshwar Mahadev statue at Sondur." },
+    { "title": "State President, Chhattisgarh", "text": "Appointed Pradesh Adhyaksh (State President) of the Atal Bhartiya Hindu Foundation, Chhattisgarh, by letter dated 17 August 2026." },
+    { "title": "Press recognition", "text": "Covered by Dainik Bhaskar and Haribhoomi; praised by Sarpanch Jeevan Nag as a matter of pride for the region." }
+  ],
+  "faith": {
+    "title": "Temples & faith",
+    "text": [
+      "Faith is at the heart of the Foundation's work. At Sondur, near the Muchkund Rishi sthal and Sondur Dam, Mr. Hitesh Sinha built a 40-foot statue of Lord Bholenath (Muchkundeshwar Mahadev), fulfilling a dream of his late father.",
+      "The pran pratishtha was performed on 1 March 2026 (Falgun Shukla Trayodashi, Samvat 2082, Pradosh Ravi Pushya yoga, Abhijit muhurat) by Swami Shri Indubhavanand Tirth Maharaj, a disciple of Dwarka Sharada Peeth Shankaracharya Swami Sadanand Saraswati Ji Maharaj."
+    ],
+    "album": "muchkundeshwar-temple",
+    "link": "/initiatives/temples-and-faith"
+  },
+  "publicLife": {
+    "title": "In public life",
+    "text": [
+      "Alongside the Foundation's non-political social service, Mr. Hitesh Sinha is active in public life. He has been appointed Pradesh Adhyaksh (State President), Chhattisgarh, of the Atal Bhartiya Hindu Foundation - an organisation whose letterhead describes it as supported by the Bharatiya Janata Party - in an appointment letter dated 17 August 2026.",
+      "He meets people at public programmes across the region and has been welcomed and honoured by supporters and community groups."
+    ],
+    "role": { "title": "State President (Pradesh Adhyaksh), Chhattisgarh", "org": "Atal Bhartiya Hindu Foundation", "date": "2026-08-17" },
+    "albums": ["public-life", "felicitations"]
+  },
+  "gallery": [
+    "mass-marriage/vivah-rasm.jpg",
+    "blanket-distribution/blanket-2.jpg",
+    "mass-marriage/newlyweds-blessings.jpg"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "temples-and-faith",
+  "order": 3,
+  "title": "Temples & Faith",
+  "status": "Completed - Sondur",
+  "icon": "landmark",
+  "tagline": "A 40-foot Bholenath, built for the people of the region.",
+  "summary": "The Foundation builds places of worship that bring communities together - most recently the 40-ft Muchkundeshwar Mahadev statue at Sondur.",
+  "cover": "/images/gallery/muchkundeshwar-temple/shiva-statue.jpg",
+  "story": [
+    "Near the Muchkund Rishi sthal and Sondur Dam, the Foundation built a 40-foot statue of Lord Bholenath, along with a Shivling and Nandi. It fulfils a dream of Late Shri Mahesh Sinha, and has already become a new centre of faith for the region.",
+    "The pran pratishtha was performed on Sunday, 1 March 2026 (Falgun Shukla Trayodashi, Samvat 2082, in Pradosh Ravi Pushya yoga at the Abhijit muhurat) by Swami Shri Indubhavanand Tirth Maharaj, disciple of Dwarka Sharada Peeth Shankaracharya Swami Sadanand Saraswati Ji Maharaj. The plaque at the site credits Hitesh Mahesh Sinha as the builder of the statue.",
+    "A five-day observance preceded it, with puja, bhajan-kirtan, havan and bhandara for thousands of devotees. The Foundation has announced that every Mahashivratri a community mass marriage will be held here."
+  ],
+  "impact": [
+    { "label": "Statue height", "value": "40 ft" },
+    { "label": "Days of observance", "value": "5" },
+    { "label": "Consecrated", "value": "1 Mar 2026" }
+  ],
+  "gallery": "muchkundeshwar-temple",
+  "video": "/videos/gallery/sondur/sondur-eco-park.mp4",
+  "campaign": "muchkundeshwar-mass-marriage-2026"
+}

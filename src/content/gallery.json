@@ -1,0 +1,40 @@
+{
+  "_note": "Photos in /public/images/gallery/<album>/ and videos in /public/videos/gallery/<album>/ are discovered automatically. Optional: describe albums and files here. Item keys are '<album>/<filename>'. Dates are optional.",
+  "albums": {
+    "mass-marriage": { "title": "Mass Marriage - Feb 2026", "category": "Mass Marriage", "date": "2026-02-28", "description": "Eleven couples married with Vedic rites at Mechka, Sondur." },
+    "muchkundeshwar-temple": { "title": "Muchkundeshwar Mahadev Temple", "category": "Temples & Faith", "date": "2026-03-01", "description": "The 40-ft Bholenath statue, its pran pratishtha and the saints who blessed it." },
+    "blanket-distribution": { "title": "Blanket Distribution", "category": "Relief", "description": "Warm blankets handed to families in rural Chhattisgarh." },
+    "sondur": { "title": "Sondur Eco Park", "category": "Temples & Faith", "date": "2026-02-25", "description": "The sacred landscape around Sondur Dam." },
+    "felicitations": { "title": "Felicitations & Honours", "category": "Public Life", "description": "Community events where Mr. Hitesh Sinha was honoured and welcomed." },
+    "public-life": { "title": "Public Life", "category": "Public Life", "description": "Mr. Hitesh Sinha with supporters, colleagues and public figures." }
+  },
+  "items": {
+    "mass-marriage/vivah-rasm.jpg": { "title": "Blessing the couple", "caption": "The founder blesses a bride during the wedding rituals.", "date": "2026-02-28" },
+    "mass-marriage/gathering-crowd.jpg": { "title": "Thousands gather at Sondur", "caption": "Villagers from across the region joined the celebration.", "date": "2026-02-28" },
+    "mass-marriage/vedic-rituals.jpg": { "title": "Vedic rituals", "caption": "A bride and groom perform rituals led by priests.", "date": "2026-02-28" },
+    "mass-marriage/newlyweds-blessings.jpg": { "title": "Newlyweds with well-wishers", "caption": "The eleven couples with guests of honour.", "date": "2026-02-28" },
+    "mass-marriage/community-gathering.jpg": { "title": "Community under the pandal", "caption": "Women and families seated for the ceremony.", "date": "2026-02-28" },
+    "muchkundeshwar-temple/shiva-statue.jpg": { "title": "The 40-ft Bholenath statue", "caption": "Devotees offered darshan and puja after the pran pratishtha. Photo: Naidunia.", "date": "2026-03-01" },
+    "muchkundeshwar-temple/pran-pratishtha-plaque.jpg": { "title": "Pran pratishtha plaque", "caption": "Consecrated by Swami Shri Indubhavanand Tirth Maharaj on 1 March 2026; statue built by Hitesh Mahesh Sinha.", "date": "2026-03-01" },
+    "muchkundeshwar-temple/pran-pratishtha-with-seer.jpg": { "title": "At the Shivling", "caption": "A saint and his disciple at the consecration site.", "date": "2026-03-01" },
+    "muchkundeshwar-temple/with-the-seer.jpg": { "title": "Seeking blessings", "caption": "Mr. Hitesh Sinha with a revered seer." },
+    "muchkundeshwar-temple/sant-blessing-certificate.jpg": { "title": "Blessings and a keepsake", "caption": "A saint presents a framed memento to the family." },
+    "muchkundeshwar-temple/memorial-late-mahesh-sinha.jpg": { "title": "In memory of Late Shri Mahesh Sinha", "caption": "Memorial plaque: Late Shri Mahesh Sinha, 23-04-1966 to 04-12-2016." },
+    "blanket-distribution/blanket-1.jpg": { "title": "Handing over blankets", "caption": "Mr. Hitesh Sinha giving blankets to women and children." },
+    "blanket-distribution/blanket-2.jpg": { "title": "Warmth for the winter", "caption": "Families receive blankets in person." },
+    "blanket-distribution/blanket-3.jpg": { "title": "Distribution drive", "caption": "Children and mothers gather for the drive." },
+    "sondur/sondur-eco-park.mp4": { "title": "Sondur Eco Park", "caption": "A walk through the scenic Sondur Eco Park. Video credit: Tamraj Sahu.", "date": "2026-02-25" },
+    "felicitations/felicitation-1.jpg": { "title": "Honoured by the community", "caption": "A felicitation ceremony with garlands and mementos." },
+    "felicitations/felicitation-2.jpg": { "title": "Memento presentation", "caption": "A commemorative shield is presented on stage." },
+    "felicitations/memento-exchange.jpg": { "title": "Presenting a memento", "caption": "A framed devotional memento is presented on stage." },
+    "felicitations/stage-felicitation.jpg": { "title": "On stage", "caption": "Greetings and mementos exchanged on stage." },
+    "felicitations/stage-group.jpg": { "title": "With well-wishers", "caption": "A group photo at the end of the programme." },
+    "public-life/garlanded-welcome.jpg": { "title": "A warm welcome", "caption": "Welcomed with marigold garlands by supporters." },
+    "public-life/with-colleague.jpg": { "title": "With a colleague", "caption": "At a public event." },
+    "public-life/walking-with-supporters.jpg": { "title": "Among supporters", "caption": "Walking with colleagues and supporters." },
+    "public-life/with-former-cm-shankersinh-vaghela.jpg": { "title": "With Shankersinh Vaghela", "caption": "With Shankersinh Vaghela ‘Bapu’, former Chief Minister of Gujarat (as captioned on the photograph)." },
+    "public-life/welcomed-by-supporters.jpg": { "title": "Welcomed by the people", "caption": "Supporters greet Mr. Hitesh Sinha." },
+    "public-life/road-show.jpg": { "title": "Road show", "caption": "Travelling with supporters during a public programme." },
+    "public-life/meeting-in-delhi-1.jpg": { "title": "Meeting in New Delhi", "caption": "A meeting with a senior public figure." }
+  }
+}

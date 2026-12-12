@@ -1,0 +1,17 @@
+{
+  "slug": "future-projects",
+  "order": 8,
+  "title": "Future Projects",
+  "status": "Planned",
+  "icon": "landmark",
+  "tagline": "An orphanage, an elder care home, a gaushala.",
+  "summary": "A 100-bed orphanage, a 100-bed elder care home and a gaushala - the institutions the Foundation hopes to build next.",
+  "cover": "/images/gallery/mass-marriage/newlyweds-blessings.jpg",
+  "story": [
+    "Beyond events and drives, the Foundation wants to build permanent places of care. See the full roadmap on the Future Vision page."
+  ],
+  "impact": [{ "label": "Planned beds", "value": "200" }],
+  "gallery": null,
+  "video": null,
+  "campaign": null
+}

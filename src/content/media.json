@@ -1,0 +1,41 @@
+{
+  "_note": "Add entries to any list. 'youtube' takes a video ID. 'pdf' items open in the built-in PDF viewer (put files in /public/downloads).",
+  "press": [
+    {
+      "id": "dainik-bhaskar-2026-03-03",
+      "outlet": "Dainik Bhaskar",
+      "city": "Dhamtari",
+      "date": "2026-03-03",
+      "headline": "40-ft Muchkundeshwar Mahadev statue installed; 11 daughters of poor families married",
+      "originalHeadline": "40 फीट ऊंची मुचकुंदेश्वर महादेव की प्रतिमा स्थापित, 11 निर्धन कन्याओं का कराया विवाह",
+      "summary": "Report on the five-day observance at Sondur, the installation of the statue near Muchkund Rishi sthal, and the mass marriage of 11 couples with household gifts.",
+      "image": "/images/media/dainik-bhaskar-2026-03-03.jpg",
+      "width": 896,
+      "height": 1045
+    },
+    {
+      "id": "haribhoomi-2026-03-01",
+      "outlet": "Haribhoomi",
+      "city": "Dhamtari",
+      "date": "2026-03-01",
+      "headline": "Vedic mass marriage of 11 poor daughters held at Mechka",
+      "originalHeadline": "मेचका में वैदिक रीति से 11 निर्धन कन्याओं का हुआ सामूहिक विवाह",
+      "summary": "Coverage of the 28 Feb 2026 community wedding at Mechka (Sondur) in front of the Shiva statue, with Rudrabhishek and Chandi yagya.",
+      "image": "/images/media/haribhoomi-2026-03-01.jpg",
+      "width": 915,
+      "height": 1280
+    }
+  ],
+  "news": [],
+  "events": [
+    { "title": "Muchkundeshwar Mahadev Pratishtha & Mass Marriage", "date": "2026-02-25", "endDate": "2026-03-01", "location": "Sondur, Dhamtari", "text": "Five days of puja, pran pratishtha, bhajan-kirtan, havan and bhandara; mass marriage of 11 couples on 28 February.", "href": "/campaigns/muchkundeshwar-mass-marriage-2026" }
+  ],
+  "interviews": [],
+  "youtube": [],
+  "social": [],
+  "downloads": [
+    { "title": "Dainik Bhaskar clipping (3 Mar 2026)", "type": "image", "file": "/images/media/dainik-bhaskar-2026-03-03.jpg" },
+    { "title": "Haribhoomi clipping (1 Mar 2026)", "type": "image", "file": "/images/media/haribhoomi-2026-03-01.jpg" },
+    { "title": "Founder profile (print / save as PDF)", "type": "page", "file": "/founder/profile" }
+  ]
+}

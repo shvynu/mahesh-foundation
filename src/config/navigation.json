@@ -1,0 +1,25 @@
+{
+  "main": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about" },
+    { "label": "Founder", "href": "/founder" },
+    { "label": "Initiatives", "href": "/initiatives" },
+    { "label": "Campaigns", "href": "/campaigns" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Media", "href": "/media" },
+    { "label": "Future Vision", "href": "/future-vision" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "footerQuick": [
+    { "label": "About the Foundation", "href": "/about" },
+    { "label": "Our Founder", "href": "/founder" },
+    { "label": "Initiatives", "href": "/initiatives" },
+    { "label": "Campaigns", "href": "/campaigns" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Press & Media", "href": "/media" }
+  ],
+  "legal": [
+    { "label": "Privacy Policy", "href": "/privacy" },
+    { "label": "Terms of Use", "href": "/terms" }
+  ]
+}

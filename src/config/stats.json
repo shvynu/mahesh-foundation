@@ -1,0 +1,9 @@
+{
+  "_note": "Edit numbers here. Only verified figures are included by default - add 'Volunteers', 'Blankets Distributed' etc. when you have confirmed counts. 'value' is a number, 'suffix' is optional (e.g. '+').",
+  "items": [
+    { "label": "Couples Married in Mass Marriage (Feb 2026)", "short": "Couples Married", "value": 11, "suffix": "", "icon": "heart-handshake" },
+    { "label": "Households Established with Full Gift Sets", "short": "Households Set Up", "value": 11, "suffix": "", "icon": "home" },
+    { "label": "Height of Muchkundeshwar Mahadev Statue (feet)", "short": "Feet Statue Installed", "value": 40, "suffix": "", "icon": "mountain" },
+    { "label": "Days of Religious Observance, 25 Feb - 1 Mar 2026", "short": "Days of Observance", "value": 5, "suffix": "", "icon": "sunrise" }
+  ]
+}

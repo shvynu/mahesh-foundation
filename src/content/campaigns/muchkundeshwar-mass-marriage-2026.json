@@ -1,0 +1,24 @@
+{
+  "slug": "muchkundeshwar-mass-marriage-2026",
+  "title": "Muchkundeshwar Mahadev Pratishtha & Mass Marriage 2026",
+  "summary": "A five-day observance at Sondur culminating in the installation of a 40-ft Bholenath statue and the marriage of 11 couples.",
+  "description": [
+    "From 25 February to 1 March 2026, Mahesh Foundation Chhattisgarh organised a five-day religious observance near the Muchkund Rishi sthal and Sondur Dam, Dhamtari. Daily rituals included nitya puja, pran pratishtha, bhajan-kirtan, havan and bhandara, with Rudrabhishek and Chandi yagya led by acharyas and pandits.",
+    "On Saturday, 28 February, eleven daughters of poor families were married with Vedic rites. Each couple received household essentials - bed, almirah, sofa set, cooler, dressing table, utensils - to begin married life. The statue was consecrated on 1 March 2026 by Swami Shri Indubhavanand Tirth Maharaj. Thousands of villagers attended, and Sarpanch Jeevan Nag of Mechka praised the event as a matter of pride for the region."
+  ],
+  "status": "Completed",
+  "startDate": "2026-02-25",
+  "endDate": "2026-03-01",
+  "location": "Mechka (Sondur), Dhamtari, Chhattisgarh",
+  "cover": "/images/gallery/mass-marriage/gathering-crowd.jpg",
+  "gallery": "mass-marriage",
+  "video": null,
+  "progress": { "label": "Couples married", "current": 11, "target": 11 },
+  "impact": [
+    { "label": "Couples married", "value": "11" },
+    { "label": "Statue height", "value": "40 ft" },
+    { "label": "Days", "value": "5" }
+  ],
+  "future": "The Foundation will hold a community mass marriage every year around Mahashivratri, on a larger scale.",
+  "press": ["dainik-bhaskar-2026-03-03", "haribhoomi-2026-03-01"]
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "blanket-distribution",
+  "order": 2,
+  "title": "Blanket Distribution",
+  "status": "Active - Seasonal",
+  "icon": "layers",
+  "tagline": "Warmth for families facing the winter cold.",
+  "summary": "Every winter the Foundation delivers blankets to families in rural Chhattisgarh - handed over in person.",
+  "cover": "/images/gallery/blanket-distribution/blanket-2.jpg",
+  "story": [
+    "For many families in rural areas, a winter night can be dangerous. The Foundation's blanket drives bring warmth directly to women, children and the elderly in their own villages.",
+    "Mr. Hitesh Sinha takes part in the distributions himself, speaking with families as the blankets are handed over."
+  ],
+  "impact": [
+    { "label": "Distribution type", "value": "In person" },
+    { "label": "Season", "value": "Winter" }
+  ],
+  "gallery": "blanket-distribution",
+  "video": null,
+  "campaign": "winter-blanket-drive"
+}

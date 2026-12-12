@@ -1,0 +1,36 @@
+{
+  "intro": "Mahesh Foundation Chhattisgarh is a not-for-profit social service foundation rooted in Dhamtari, Chhattisgarh. It exists to carry forward a simple idea: that every family deserves to celebrate life's milestones with dignity, regardless of means.",
+  "mission": "To serve people in need with compassion and dignity - through community mass marriage programmes, relief and welfare drives, and long-term care projects - and to do so transparently, with the community as a partner.",
+  "vision": "A Chhattisgarh where no daughter's wedding is delayed by poverty, no elder is left without care, no child is left without a home, and where faith and service walk together.",
+  "values": [
+    { "title": "Compassion", "icon": "heart", "text": "We begin with empathy - listening first, then acting with kindness." },
+    { "title": "Dignity", "icon": "shield", "text": "Help is given respectfully and in public celebration, never as charity that diminishes." },
+    { "title": "Transparency", "icon": "eye", "text": "We share what we do, where and with whom - through photos, press coverage and open reports." },
+    { "title": "Community", "icon": "users", "text": "Villages, panchayats, priests and volunteers work together; the foundation is a facilitator, not a bystander." },
+    { "title": "Sustainability", "icon": "sprout", "text": "We choose projects that keep giving - homes, institutions and traditions that last." },
+    { "title": "Faith & Harmony", "icon": "sun", "text": "We honour tradition and bring people together in the spirit of social harmony." }
+  ],
+  "inspiration": {
+    "title": "A dream inherited",
+    "body": [
+      "The Foundation carries the name of Late Shri Mahesh Sinha (1966 - 2016) of Dhamtari, Raipur, Chhattisgarh, India, whose thinking and values shaped his son's calling. His dream included installing a grand statue of Lord Bholenath in the region and standing beside poor families at the most important moment of their daughters' lives.",
+      "Speaking to the press after the Feb 2026 programme, Mr. Hitesh Sinha described it as an effort to fulfil his late father's vision. Every programme the Foundation undertakes is a continuation of that promise."
+    ]
+  },
+  "memorial": {
+    "name": "Late Shri Mahesh Sinha",
+    "years": "23 April 1966 - 4 December 2016",
+    "image": "/images/about/mahesh-sinha-memorial.jpg",
+    "text": "A memorial plaque honours the man whose name the Foundation carries."
+  },
+  "timeline": [
+    { "year": "The Inspiration", "title": "A father's values", "text": "Late Shri Mahesh Sinha's dream of serving the poor and honouring faith becomes the guiding idea for the family." },
+    { "year": "Foundation", "title": "Mahesh Foundation Chhattisgarh begins", "text": "Mr. Hitesh Sinha establishes the Foundation in Dhamtari to turn that dream into organised, lasting service." },
+    { "year": "Winter Drive", "title": "Blanket distribution", "text": "Warm blankets are handed to families in rural Chhattisgarh, in person, by the founder himself." },
+    { "year": "25 Feb - 1 Mar 2026", "title": "Muchkundeshwar Mahadev Pratishtha", "text": "A five-day observance at Sondur with daily puja, pran pratishtha, bhajan-kirtan, havan and bhandara, concluding with purnahuti. A 40-ft statue of Lord Bholenath is installed near the Muchkund Rishi sthal." },
+    { "year": "4 Dec 2016", "title": "A legacy begins", "text": "Late Shri Mahesh Sinha passes away. His son carries his dreams forward." },
+    { "year": "28 Feb 2026", "title": "11 couples married", "text": "Eleven daughters of poor families are married with Vedic rites, receiving household essentials from the Foundation, in the presence of thousands." },
+    { "year": "1 Mar 2026", "title": "Pran pratishtha of Muchkundeshwar Mahadev", "text": "Swami Shri Indubhavanand Tirth Maharaj consecrates the 40-ft statue built by Mr. Hitesh Sinha, in the presence of devotees." },
+    { "year": "Looking Ahead", "title": "A yearly Mahashivratri mass marriage", "text": "The Foundation has announced it will hold a community marriage every year on Mahashivratri, on a grander scale." }
+  ]
+}

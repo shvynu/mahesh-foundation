@@ -1,0 +1,10 @@
+{
+  "intro": "Our next chapters are built around one question: who is still left without care? These are the projects the Foundation has set its sights on.",
+  "projects": [
+    { "id": "shiva-statue", "title": "40-ft Lord Shiva Statue at Sondur Dam", "status": "Completed", "phase": "Phase 1", "icon": "mountain", "text": "The 40-foot statue of Muchkundeshwar Mahadev was installed in February 2026 near the Muchkund Rishi sthal, creating a new centre of faith. Next: landscaping, visitor facilities and a yearly Mahashivratri gathering.", "image": "/images/gallery/muchkundeshwar-temple/pran-pratishtha-plaque.jpg" },
+    { "id": "orphanage", "title": "100-bed Orphanage", "status": "Planned", "phase": "Phase 2", "icon": "baby", "text": "A safe, loving home with schooling, nutrition and counselling so that every child grows up with dignity and opportunity." },
+    { "id": "elder-care", "title": "100-bed Elder Care Home", "status": "Planned", "phase": "Phase 2", "icon": "heart-handshake", "text": "A peaceful residence with medical care, companionship and spiritual practice for elders who have no one to turn to." },
+    { "id": "gaushala", "title": "Gaushala", "status": "Planned", "phase": "Phase 3", "icon": "sprout", "text": "A well-run shelter for cows, in keeping with the region's traditions of compassion towards all living beings." },
+    { "id": "community", "title": "Community Development Projects", "status": "Ongoing", "phase": "Continuous", "icon": "users", "text": "Annual mass marriages, relief drives, education and health support - delivered with local panchayats and volunteers." }
+  ]
+}

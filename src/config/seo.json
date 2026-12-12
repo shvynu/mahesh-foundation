@@ -1,0 +1,17 @@
+{
+  "titleTemplate": "%s | Mahesh Foundation Chhattisgarh",
+  "defaultOgImage": "/og.jpg",
+  "pages": {
+    "home": { "title": "Mahesh Foundation Chhattisgarh - Serving Humanity with Compassion", "description": "Mahesh Foundation Chhattisgarh, founded by Mr. Hitesh Sinha, serves communities through mass marriage programmes, blanket distribution and long-term welfare projects." },
+    "about": { "title": "About the Foundation", "description": "Our mission, vision and values - and the story of how Late Shri Mahesh Sinha's dream became a movement of service in Chhattisgarh." },
+    "founder": { "title": "Mr. Hitesh Sinha - Founder", "description": "The journey, vision and public service of Mr. Hitesh Sinha, founder of Mahesh Foundation Chhattisgarh." },
+    "initiatives": { "title": "Our Initiatives", "description": "Mass marriages, temples, blanket distribution, education, medical assistance, community welfare and disaster relief by Mahesh Foundation Chhattisgarh." },
+    "campaigns": { "title": "Campaigns", "description": "Follow our campaigns across Chhattisgarh - what we did, where, and the impact it created." },
+    "gallery": { "title": "Gallery", "description": "Photos and videos from Mahesh Foundation Chhattisgarh programmes, filterable by album, category and date." },
+    "media": { "title": "Press & Media", "description": "Newspaper coverage, news, events and downloads about Mahesh Foundation Chhattisgarh." },
+    "futureVision": { "title": "Future Vision", "description": "A 100-bed orphanage, 100-bed elder care home, a gaushala and more - the roadmap of Mahesh Foundation Chhattisgarh." },
+    "contact": { "title": "Contact & Volunteer", "description": "Get in touch with Mahesh Foundation Chhattisgarh, register as a volunteer or find us on the map." },
+    "privacy": { "title": "Privacy Policy", "description": "How Mahesh Foundation Chhattisgarh handles your information." },
+    "terms": { "title": "Terms of Use", "description": "Terms for using the Mahesh Foundation Chhattisgarh website." }
+  }
+}

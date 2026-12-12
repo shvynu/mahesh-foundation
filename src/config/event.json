@@ -1,0 +1,8 @@
+{
+  "_note": "Drives the countdown on the home page. Hidden automatically once the date has passed. Confirm the Mahashivratri date before publishing.",
+  "enabled": true,
+  "title": "Next Mahashivratri Mass Marriage Programme",
+  "description": "The Foundation has announced that a community mass marriage will be held every year around Mahashivratri.",
+  "date": "2027-03-06T06:00:00+05:30",
+  "location": "Sondur, Dhamtari, Chhattisgarh"
+}

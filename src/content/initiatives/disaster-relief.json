@@ -1,0 +1,18 @@
+{
+  "slug": "disaster-relief",
+  "order": 7,
+  "title": "Disaster Relief",
+  "status": "Planned",
+  "icon": "life-buoy",
+  "tagline": "Ready when communities need us most.",
+  "summary": "Planned rapid-response support - food, shelter and essential supplies - when floods, fires or other emergencies strike.",
+  "cover": "/videos/gallery/sondur/sondur-eco-park.jpg",
+  "story": [
+    "The Foundation's experience in organising large gatherings and distributing supplies in person is the base for a dedicated relief capability.",
+    "We are building a volunteer network that can respond quickly. If you'd like to be part of it, register as a volunteer."
+  ],
+  "impact": [{ "label": "Status", "value": "In planning" }],
+  "gallery": null,
+  "video": null,
+  "campaign": null
+}

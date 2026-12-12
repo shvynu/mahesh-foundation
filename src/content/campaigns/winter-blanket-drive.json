@@ -1,0 +1,19 @@
+{
+  "slug": "winter-blanket-drive",
+  "title": "Winter Blanket Drive",
+  "summary": "Blankets handed directly to families in rural Chhattisgarh to protect them from the winter cold.",
+  "description": [
+    "The winter blanket drive takes warmth to families who need it most. Volunteers and the founder personally hand blankets to women, children and elders in village communities.",
+    "Photographs from the drive are in the gallery below."
+  ],
+  "status": "Seasonal",
+  "startDate": null,
+  "endDate": null,
+  "location": "Rural communities, Chhattisgarh",
+  "cover": "/images/gallery/blanket-distribution/blanket-2.jpg",
+  "gallery": "blanket-distribution",
+  "video": null,
+  "progress": null,
+  "impact": [{ "label": "Delivery", "value": "In person" }],
+  "future": "The drive will be repeated and expanded each winter."
+}

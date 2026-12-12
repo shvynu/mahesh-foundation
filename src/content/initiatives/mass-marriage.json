@@ -1,0 +1,22 @@
+{
+  "slug": "mass-marriage",
+  "order": 1,
+  "title": "Mass Marriage Programme",
+  "status": "Active - Annual",
+  "icon": "heart-handshake",
+  "tagline": "Dignified weddings for daughters of families who cannot afford them.",
+  "summary": "A community wedding where every couple is married with Vedic rites in front of the whole village - and starts married life with the household essentials they need.",
+  "cover": "/images/gallery/mass-marriage/vivah-rasm.jpg",
+  "story": [
+    "On 28 February 2026, eleven daughters of poor families were married at Mechka, Sondur, in the presence of the Shiva statue. Priests conducted the ceremony with agni sakshi and saptapadi; guests of honour blessed the couples; the entire gathering was served bhandara.",
+    "Each couple received a gift set to begin their household: a bed, almirah, sofa set, cooler, dressing table, utensils and other essentials. The decision was deliberate - that no family should feel any shortfall in their daughter's wedding."
+  ],
+  "impact": [
+    { "label": "Couples married", "value": "11" },
+    { "label": "Days of observance", "value": "5" },
+    { "label": "Gift items per household", "value": "6+" }
+  ],
+  "gallery": "mass-marriage",
+  "video": null,
+  "campaign": "muchkundeshwar-mass-marriage-2026"
+}

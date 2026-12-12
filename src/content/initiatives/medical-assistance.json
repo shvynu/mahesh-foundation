@@ -1,0 +1,18 @@
+{
+  "slug": "medical-assistance",
+  "order": 5,
+  "title": "Medical Assistance",
+  "status": "Planned",
+  "icon": "stethoscope",
+  "tagline": "Care that reaches families before a crisis.",
+  "summary": "Planned health camps and treatment support for families who cannot afford care, along with the future 100-bed elder care home.",
+  "cover": "/images/gallery/mass-marriage/community-gathering.jpg",
+  "story": [
+    "The Foundation intends to organise health camps in partnership with local doctors and to support families facing medical expenses.",
+    "Medical care will also be central to the elder care home planned as part of the Foundation's long-term vision."
+  ],
+  "impact": [{ "label": "Status", "value": "In planning" }],
+  "gallery": null,
+  "video": null,
+  "campaign": null
+}

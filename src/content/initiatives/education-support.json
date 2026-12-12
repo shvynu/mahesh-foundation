@@ -1,0 +1,18 @@
+{
+  "slug": "education-support",
+  "order": 4,
+  "title": "Education Support",
+  "status": "Planned",
+  "icon": "graduation-cap",
+  "tagline": "Helping children stay in school.",
+  "summary": "Planned support for children of families the Foundation serves: school supplies, uniforms and scholarships.",
+  "cover": "/images/covers/education.jpg",
+  "story": [
+    "Many of the children we meet at relief drives are the first generation in their families who could attend school. The Foundation aims to remove the small barriers - books, uniforms, fees - that push children out of classrooms.",
+    "This initiative is being designed together with local schools and panchayats."
+  ],
+  "impact": [{ "label": "Status", "value": "In planning" }],
+  "gallery": null,
+  "video": null,
+  "campaign": null
+}
